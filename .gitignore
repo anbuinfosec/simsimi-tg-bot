@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+bot.log
+*.log
+
+# Database files
+db.json
+
+# Optional npm cache folder
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "name": "simsimi-tg-bot",
+  "version": "1.0.0",
+  "description": "A simple Telegram chatbot powered by [node-simipro](https://www.npmjs.com/package/node-simipro) that replies intelligently to user messages using AI. Supports multiple languages with easy language switching commands.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "anbuinfosec",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "fs-extra": "^11.3.0",
+    "node-simipro": "^2.0.2",
+    "node-telegram-bot-api": "^0.63.0"
+  },
+  "license": "MIT",
+  "type": "commonjs"
+}
